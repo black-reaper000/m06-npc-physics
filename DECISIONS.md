@@ -1,0 +1,6 @@
+# Decisions
+
+- **2026-12-17 — Preserve the CPU reference.** Keep the installed CPU ProtoMotions environment and pinned checkout for replay and evaluation. Use a separate CUDA virtual environment for PPO and explicitly launch native rollout workers with the old interpreter. A physics backend switch would confound the CPU/CUDA optimizer comparison.
+- **2026-12-17 — Keep the get-up gate separate from BRACE.** Activate on measured pelvis height below 0.48 m and release after 15 upright samples. Retain the frozen tracker and apply joint-target corrections through native PD. Held-out results establish when the controller acts and show that it does not yet achieve a get-up.
+- **2026-12-17 — Validate GPU physics before migration.** Use the standalone MJWarp probe to establish hardware support. Prefer the existing ProtoMotions Newton route as the integration candidate because it already wraps MJWarp. The current recovery adapter relies on native MuJoCo data and contact APIs. Verify single-world physical parity before batching.
+- **2026-12-17 — Keep split provenance.** Record exact seed, clip, and phase in each plan. The held-out split governs residual training. Exposure of the frozen tracker to those motions remains unknown.

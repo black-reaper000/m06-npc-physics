@@ -1,0 +1,42 @@
+{
+  "benchmark": "physics only, passive SOMA, no recovery policy",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "mujoco": "3.5.0",
+  "graph_capture": true,
+  "warp": "1.12.0",
+  "results": [
+    {
+      "worlds": 1,
+      "substeps": 320,
+      "gpu_seconds": 0.23855309999999008,
+      "cpu_serial_seconds": 0.020362900002510287,
+      "gpu_world_substeps_per_second": 1341.420421700717,
+      "cpu_serial_world_substeps_per_second": 15714.853972693045,
+      "first_gpu_step_seconds": 1.3941092999993998,
+      "gpu_final_root_height_m": 0.9816391468048096,
+      "cpu_final_root_height_m": 0.9816389533852674
+    },
+    {
+      "worlds": 32,
+      "substeps": 320,
+      "gpu_seconds": 0.28747090000251774,
+      "cpu_serial_seconds": 0.7016264999983832,
+      "gpu_world_substeps_per_second": 35620.99676840444,
+      "cpu_serial_world_substeps_per_second": 14594.65969432967,
+      "first_gpu_step_seconds": 0.00951119999808725,
+      "gpu_final_root_height_m": 0.9816391468048096,
+      "cpu_final_root_height_m": 0.9816389533852674
+    },
+    {
+      "worlds": 128,
+      "substeps": 320,
+      "gpu_seconds": 0.37854520000109915,
+      "cpu_serial_seconds": 3.0137051999990945,
+      "gpu_world_substeps_per_second": 108203.72309536897,
+      "cpu_serial_world_substeps_per_second": 13591.243098366856,
+      "first_gpu_step_seconds": 0.013485400002537062,
+      "gpu_final_root_height_m": 0.9816391468048096,
+      "cpu_final_root_height_m": 0.9816389533852674
+    }
+  ]
+}

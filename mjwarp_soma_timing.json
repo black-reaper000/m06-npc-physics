@@ -1,0 +1,30 @@
+{
+  "benchmark": "physics only, passive SOMA, no recovery policy",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "mujoco": "3.5.0",
+  "warp": "1.12.0",
+  "results": [
+    {
+      "worlds": 1,
+      "substeps": 320,
+      "gpu_seconds": 3.2173670000011043,
+      "cpu_serial_seconds": 0.020388400000229012,
+      "gpu_world_substeps_per_second": 99.46021078723383,
+      "cpu_serial_world_substeps_per_second": 15695.199230758943,
+      "first_gpu_step_seconds": 106.20766200000071,
+      "gpu_final_root_height_m": 0.9816391468048096,
+      "cpu_final_root_height_m": 0.9816389533852674
+    },
+    {
+      "worlds": 32,
+      "substeps": 320,
+      "gpu_seconds": 3.7017551000026288,
+      "cpu_serial_seconds": 0.7520987999996578,
+      "gpu_world_substeps_per_second": 2766.2553905828963,
+      "cpu_serial_world_substeps_per_second": 13615.23246680444,
+      "first_gpu_step_seconds": 0.011731200000212993,
+      "gpu_final_root_height_m": 0.9816391468048096,
+      "cpu_final_root_height_m": 0.9816389533852674
+    }
+  ]
+}
